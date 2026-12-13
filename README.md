@@ -1,2 +1,2 @@
 # mern-stack-learning
-My daily learning and practice of MERN Stack development
+My daily learning and practice of MERN Stack development.
